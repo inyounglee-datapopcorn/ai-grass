@@ -1,12 +1,12 @@
 {
  "version": 1,
  "generator": "ai-grass",
- "updatedAt": "2026-12-24T14:55:58.835Z",
+ "updatedAt": "2026-12-25T15:09:41.618Z",
  "timezone": "Asia/Seoul",
  "machines": {
   "9438e08156": {
    "label": "Mac-9438",
-   "lastSync": "2026-12-24T14:55:58.835Z",
+   "lastSync": "2026-12-25T15:09:41.618Z",
    "days": {
     "2026-10-09": {
      "claude": 465636,
